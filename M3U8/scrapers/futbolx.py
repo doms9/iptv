@@ -14,9 +14,7 @@ urls: dict[str, dict[str, str | float]] = {}
 
 TAG = "FUTBOLX"
 
-CACHE_FILE = Cache(TAG, exp=10_800)
-
-API_FILE = Cache(f"{TAG}-api", exp=19_800)
+CACHE_FILE = Cache(TAG, exp=14_400)
 
 BASE_URL = "https://www.futbol-x.top"
 
