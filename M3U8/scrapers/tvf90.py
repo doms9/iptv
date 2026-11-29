@@ -127,6 +127,9 @@ async def get_events() -> list[Event]:
 
             if not (b64_link := dict(parse_qsl(splits.query)).get("r")):
                 continue
+            
+            elif b64_link.startswith("/"):
+                b64_link = b64_link.split("r=")[-1]
 
             events.append(
                 Event(
