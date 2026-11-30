@@ -6,27 +6,18 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-11-29 21:54 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-11-30 12:08 UTC
 
-<h3>✅ Working Streams: 155<br>❌ Dead Streams: 16</h3>
+<h3>✅ Working Streams: 169<br>❌ Dead Streams: 7</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTU5OTY4MDM4NDM6Y2RubGl2ZXR2LnR2OmJkODQyOWJmZTE3ODA5MGYuNmUxY2M1M2MxMWMxNTZiZjZhYzIwYjRmMmFkMzZhZTA1ZThmYTMwMDcxODgwNThmZWFhMmEwZGQwMzI5ODZlOA'>Altitude Sports</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/discovery/index.m3u8'>Discovery Channel</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/disney/index.m3u8'>Disney Channel</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/history/index.m3u8'>History Channel</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/id/index.m3u8'>Investigation Discovery</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf40/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQwOjE3OTU5OTY4MDYzMDE6Y2RubGl2ZXR2LnR2OjFjZjBjNGQxNmFjYzk0YmUuYzE0MThhZGIxM2NlYjFmNzBiYzRiOGI2MWVjZjU5MzExMWI2ZjYwYzkwZjA0MzY0YjhjYzhhNDY1YjUyZWM5OQ'>NFL Network</a></td><td>cURL Error (28)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTU5OTY4MDY1MjA6Y2RubGl2ZXR2LnR2OmM0YTI0NDA4MWMzNThiNjYuODA2MWZlMWY2MzBkZDBkNWNmYmRkOWM4ZGEzZmU2NzRhNzg2NDk4ODcxNDZlNzk0N2YwOGQxZjYxMTYwMWU5Yw'>NHL Network</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/natgeo/index.m3u8'>Nat Geo</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/nickjr/index.m3u8'>Nick Jr</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTU5OTY4MDg4NTc6Y2RubGl2ZXR2LnR2OmQwMjMzMGRlMGE5M2U1YjcuNzQxNjI3MzJjY2VmYjFkMDVlMTk4YzRlZTFiMWJmMTUwMmE2YmM5MmFiYWM3Nzc4OTI0YWZiMjBkYjdlM2Q4Mw'>Sky Sports Tennis</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTU5OTY4MDkwODg6Y2RubGl2ZXR2LnR2OmYxMTIxYmZjNWIzMGViN2YuMDZmNTliYzc1Y2JiOWE5MjE5MDc3N2U0ZGQ3ZTdjZWE1YjUyNDJhNDE1NDFjNTA2NjgwMGMxOTQ5ZWRmYmM4MA'>Space City Home Network</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://89.187.179.148:826/1368/gXwiagaXda/1271'>Starz</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTU5OTY4MTAyMDA6Y2RubGl2ZXR2LnR2OjhmOWQ2YmMyODYwZTc0NDguYWJkYzVkNDg2MDQ1NWRkOWY3YzRiZTQ4ZjdkNjA5YTA3ZGFmM2RjZjMyNDMxMzQwNDg1OGQ3NGFiZGIzOTVjMg'>TNT Sports 4</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed37/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDM3OjE3OTU5OTY4MTA2MDc6Y2RubGl2ZXR2LnR2OjE4OGJjNGE4OWVjMTZmZTAuY2UyZjllNzA3NGE0ZDFhZDhhMDdkMDgwMjAwNWE3NGJjZDFlZGMzMjNlYWJlYWQwMjliMGY3MzhkZDAyNWM0OQ'>TSN 1</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3a/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNhOjE3OTU5OTY4MTA4MjM6Y2RubGl2ZXR2LnR2OjdkMmJhYTA1MmUzODMyMTkuZjFiNDk2NDU0YmYxYjA1MTE4MWY5MjMyNTAzZjA5MDdmOWNiNGFmZWEzZjJjYWUyZGE0ZTUxMmViMDA4NGU3Yw'>TSN 2</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://45.70.168.162:80/play/a01k/index.m3u8'>Telemundo Internacional</a></td><td>cURL Error (28)</td></tr>
+<tr><td><a href='https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8'>ABC</a></td><td>HTTP Error (502)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTYwNTA4MDU0NjU6Y2RubGl2ZXR2LnR2Ojk4NWZhYjgzNzBmMWQyMGMuZGQ4YjdmYWY3ZjA3MmVkZmQzZmYwNjJjZTQ0ZmE3YjZlZmYwOGZlOTQ5ODcxOGY1NDcyNzI4NDcxMjhlNTA4OQ'>MSG</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTYwNTA4MDU4NzI6Y2RubGl2ZXR2LnR2OjkyNDFjNDUzMTZlZDE1ZjEuMjk5ZThhOGY3ZTFkNWNhMGRhY2NmYjZiM2Y5Nzk4MTQwODcyY2VjNzVmM2E0YTMxNjlhOGEyNTZjMjVkYzAxNw'>NHL Network</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTYwNTA4MDc5MjM6Y2RubGl2ZXR2LnR2OjQ4YWZlMTRkNzNlZDA1NDcuYzMyMjMxODFiOGU2NjU2MTQ0YWI2NzMyNjNkNzU3NjA4NjhmMDY4YTg0OWI3YTllODRjM2Y0M2Q2ZTc5NjNmNw'>Space City Home Network</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTYwNTA4MDgxNDA6Y2RubGl2ZXR2LnR2OjBmMTcwYzY5ZGQ2OTA4NDcuNDUxODljZjFiMjIyZWZkMjE2NzAwYzFjNmVhMjI2YWE5MzAwZTM1ZGY1MTY4ZDY5MjJjMjczOTBiYzQ2YzY0OA'>SportsNet New York</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTYwNTA4MDg3NDI6Y2RubGl2ZXR2LnR2OmMwZDBlYzg1OTdkOGRiMWUuZDFkOGJhNzgyZTE5NTljMWFjZDljYTQ3ZGU4NDljYTI3Mzg2Y2JlNDBhZjE3NzM5NDcxNjhlOGFhMDc5NjYxOA'>TNT Sports 3</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTYwNTA4MDg5NDY6Y2RubGl2ZXR2LnR2OjAwZDg0NjdhMmRkMzM2MTMuMzIwMjYzOGFjMzhiZmRiNzg0ZjJkY2IzZjU2MDM0OWVkNWI5ZWUxMGUwMTA3OTBlYWNkMzEzYTczYmYxMzU3MA'>TNT Sports 4</a></td><td>HTTP Error (503)</td></tr>
 </table>
 </div>
 
