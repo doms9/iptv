@@ -134,11 +134,11 @@ check_links() {
 write_readme() {
     local total_urls=$1
 
-    local base="https://s.id/d9Base"
-    local live="https://s.id/d9Live"
-    local combined="https://s.id/d9M3U8"
-    local kodi="https://s.id/d9Kod"
-    local epg="https://s.id/d9sEPG"
+    local base="https://spoo.me/D9BASE"
+    local live="https://spoo.me/D9LIVE"
+    local combined="https://spoo.me/D9M3U8"
+    local kodi="https://spoo.me/D9KODI"
+    local epg="https://spoo.me/D9EPG"
 
     local commits="https://github.com/doms9/iptv/commits/default"
 
