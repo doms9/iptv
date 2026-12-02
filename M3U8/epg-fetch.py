@@ -16,13 +16,15 @@ EPG_FILE = Path(__file__).parent / "TV.xml"
 EPG_URLS = [
     f"https://epgshare01.online/epgshare01/epg_ripper_{EPG_ID}.xml.gz"
     for EPG_ID in [
+        "AU1",
         "CA2",
+        "CH1",
         "CO1",
         # "DE1",
         "DUMMY_CHANNELS",
         # "ES1",
-        "FANDUEL1",
-        # "FR1",
+        # "FANDUEL1",
+        "FR1",
         # "IE1",
         # "PEACOCK1",
         "PLEX1",
