@@ -22,7 +22,7 @@ EPG_URLS = [
         "CO1",
         # "DE1",
         "DUMMY_CHANNELS",
-        # "ES1",
+        "ES1",
         # "FANDUEL1",
         "FR1",
         # "IE1",
