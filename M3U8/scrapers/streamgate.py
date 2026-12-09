@@ -78,7 +78,16 @@ async def process_event(url: str, url_num: int) -> tuple[str | None, str | None]
         re.I,
     )
 
-    if not (match := valid_m3u8.search(ifr_src_data.text)):
+    valid_m3u8_2 = re.compile(
+        r"{\"(urls)\":\[\s*[\"']([^\"']+)[\"']",
+        re.I,
+    )
+
+    match = valid_m3u8.search(ifr_src_data.text) or valid_m3u8_2.search(
+        ifr_src_data.text
+    )
+
+    if not match:
         log.warning(f"URL {url_num}) No source found.")
         return nones
 
