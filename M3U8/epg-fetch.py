@@ -34,6 +34,7 @@ EPG_URLS = [
         "US2",
         "US_LOCALS1",
         # "UY1",
+        "ZA1",
     ]
 ]
 
