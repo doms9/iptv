@@ -122,7 +122,7 @@ async def main() -> None:
                 asyncio.create_task(fawa.scrape()),
                 asyncio.create_task(futbolx.scrape()),
                 asyncio.create_task(istreameast.scrape()),
-                asyncio.create_task(la18hd.scrape()),
+                # asyncio.create_task(la18hd.scrape()),
                 asyncio.create_task(mainportal.scrape()),
                 asyncio.create_task(sportsbite.scrape()),
                 # asyncio.create_task(streamfree.scrape()),
@@ -131,7 +131,7 @@ async def main() -> None:
                 asyncio.create_task(streamx723.scrape()),
                 asyncio.create_task(streamxhd.scrape()),
                 asyncio.create_task(tvf90.scrape()),
-                # asyncio.create_task(webcast.scrape()),
+                asyncio.create_task(webcast.scrape()),
                 # asyncio.create_task(xyz2.scrape()),
                 # asyncio.create_task(xyzstreams.scrape()),
             ]
