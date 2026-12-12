@@ -17,7 +17,7 @@ CACHE_FILE = Cache(TAG, exp=14_400)
 
 API_FILE = Cache(f"{TAG}-api", exp=19_800)
 
-BASE_URL = "https://la18hd.su"
+BASE_URL = "https://la18tv.su"
 
 
 async def process_event(url: str, url_num: int) -> str | None:

@@ -16,10 +16,10 @@ from scrapers import (
     mainportal,
     sportsbite,
     sportspass,
+    stream85x,
     streamfree,
     streamgate,
     streamtp,
-    streamx723,
     streamxhd,
     tvf90,
     webcast,
@@ -114,6 +114,7 @@ async def main() -> None:
             pw_tasks = [
                 # asyncio.create_task(gsports.scrape(hdl_brwsr)),
                 # asyncio.create_task(sportspass.scrape(hdl_brwsr)),
+                asyncio.create_task(streamtp.scrape(hdl_brwsr)),
                 # asyncio.create_task(kingdome.scrape(hdl_brwsr)),
             ]
 
@@ -125,10 +126,9 @@ async def main() -> None:
                 # asyncio.create_task(la18hd.scrape()),
                 asyncio.create_task(mainportal.scrape()),
                 asyncio.create_task(sportsbite.scrape()),
+                asyncio.create_task(stream85x.scrape()),
                 # asyncio.create_task(streamfree.scrape()),
                 asyncio.create_task(streamgate.scrape()),
-                asyncio.create_task(streamtp.scrape()),
-                asyncio.create_task(streamx723.scrape()),
                 asyncio.create_task(streamxhd.scrape()),
                 asyncio.create_task(tvf90.scrape()),
                 asyncio.create_task(webcast.scrape()),
@@ -156,10 +156,10 @@ async def main() -> None:
         | mainportal.urls
         | sportsbite.urls
         | sportspass.urls
+        | stream85x.urls
         | streamfree.urls
         | streamgate.urls
         | streamtp.urls
-        | streamx723.urls
         | streamxhd.urls
         | tvf90.urls
         | webcast.urls

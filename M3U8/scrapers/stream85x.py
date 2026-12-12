@@ -11,11 +11,11 @@ log = get_logger(__name__)
 
 urls: dict[str, dict[str, str | float]] = {}
 
-TAG = "STRMX723"
+TAG = "STRM85X"
 
 CACHE_FILE = Cache(TAG, exp=19_800)
 
-BASE_URL = "https://streamx723.sbs"
+BASE_URL = "https://stream85x.sbs"
 
 
 async def alt_process(url: str, url_num: int) -> str | None:

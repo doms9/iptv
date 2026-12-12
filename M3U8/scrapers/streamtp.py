@@ -1,7 +1,9 @@
 import re
 from collections import defaultdict
 from functools import partial
-from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin
+
+from playwright.async_api import Browser
 
 from .utils import Cache, Event, Time, get_logger, leagues, network
 
@@ -14,31 +16,6 @@ TAG = "STP"
 CACHE_FILE = Cache(TAG, exp=19_800)
 
 BASE_URL = "https://streamtp99a.sbs"
-
-
-async def process_event(url: str, url_num: int) -> str | None:
-    if not (
-        event_data := await network.request(
-            url,
-            url_num,
-            log=log,
-        )
-    ):
-        return
-
-    valid_m3u8 = re.compile(r'"src"\s?:"([^"]*)"', re.I)
-
-    if not (match := valid_m3u8.search(event_data.text)):
-        log.warning(f"URL {url_num}) No M3U8 found")
-        return
-
-    splits = urlsplit(match[1])
-
-    params = [(k, v) for k, v in parse_qsl(splits.query) if k.lower() != "ip"]
-
-    log.info(f"URL {url_num}) Captured M3U8")
-
-    return urlunsplit(splits._replace(query=urlencode(params)))
 
 
 async def get_events() -> list[Event]:
@@ -100,7 +77,7 @@ async def get_events() -> list[Event]:
     return events
 
 
-async def scrape() -> None:
+async def scrape(browser: Browser) -> None:
     if cached_sources := CACHE_FILE.load():
         urls.update({k: v for k, v in cached_sources.items() if v["source"]})
 
@@ -113,36 +90,40 @@ async def scrape() -> None:
     if events := await get_events():
         log.info(f"Processing {len(events)} URL(s)")
 
-        for i, ev in enumerate(events, start=1):
-            handler = partial(
-                process_event,
-                url=ev.link,
-                url_num=i,
-            )
+        async with network.event_context(browser) as context:
+            for i, ev in enumerate(events, start=1):
+                async with network.event_page(context) as page:
+                    handler = partial(
+                        network.process_event,
+                        url=ev.link,
+                        url_num=i,
+                        page=page,
+                        log=log,
+                    )
 
-            source = await network.safe_process(
-                handler,
-                url_num=i,
-                semaphore=network.HTTP_S,
-                log=log,
-            )
+                    source = await network.safe_process(
+                        handler,
+                        url_num=i,
+                        semaphore=network.PW_S,
+                        log=log,
+                    )
 
-            key = f"[{ev.sport}] {ev.name} ({TAG})"
+                    key = f"[{ev.sport}] {ev.name} ({TAG})"
 
-            tvg_id, logo = leagues.get_tvg_info(ev.sport, ev.name)
+                    tvg_id, logo = leagues.get_tvg_info(ev.sport, ev.name)
 
-            entry = {
-                "source": source,
-                "logo": logo,
-                "refer": ev.link,
-                "timestamp": ev.timestamp,
-                "tvg-id": tvg_id or "Live.Event.us",
-            }
+                    entry = {
+                        "source": source,
+                        "logo": logo,
+                        "refer": ev.link,
+                        "timestamp": ev.timestamp,
+                        "tvg-id": tvg_id or "Live.Event.us",
+                    }
 
-            cached_sources[key] = entry
+                    cached_sources[key] = entry
 
-            if source:
-                urls[key] = entry
+                    if source:
+                        urls[key] = entry
 
         log.info(f"Collected and cached {len(urls)} event(s)")
 
