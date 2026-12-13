@@ -20,6 +20,7 @@ get_status() {
     local index="$3"
     local total="$4"
     local referer="$5"
+    local origin="$6"
 
     local chnl_info response rc IFS status_code content_type index_width
 
@@ -33,6 +34,7 @@ get_status() {
             -H "Accept: */*" \
             -H "Accept-Language: en-US,en;q=0.9" \
             -H "Connection: keep-alive" \
+            -H "Origin: $origin" \
             -o /dev/null \
             -e "$referer" \
             --compressed \
@@ -114,13 +116,19 @@ check_links() {
 
             referer="https://google.com"
 
+            origin="https://google.com"
+
         elif [[ $line == \#EXTVLCOPT:http-referrer=* ]]; then
             referer=${line#*=}
+
+        elif [[ $line == \#EXTVLCOPT:http-origin=* ]]; then
+            origin=${line#*=}
 
         elif [[ $line =~ ^https?:// ]]; then
             while (($(jobs -rp | wc -l) >= MAX_JOBS)); do wait -n; done
 
-            get_status "$line" "$name" "$channel_num" "$total_urls" "$referer" &
+            get_status "$line" "$name" "$channel_num" \
+                "$total_urls" "$referer" "$origin" &
 
             ((channel_num++))
         fi
