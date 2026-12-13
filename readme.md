@@ -6,29 +6,22 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-12 17:14 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-13 08:50 UTC
 
-<h3>✅ Working Streams: 177<br>❌ Dead Streams: 18</h3>
+<h3>✅ Working Streams: 184<br>❌ Dead Streams: 11</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
 <tr><td><a href='https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8'>ABC</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTcxMDIwMDQ1MzQ6Y2RubGl2ZXR2LnR2OmJkMTE4MTFhZWI3ZGY0YjUuYzlmMzk2YjNjZDUzYmNmNjlmMzc4NmJiYjUyNDcwZTY0OTdiMDNmMjUzYWJhZWZiOWQ3MGUzNjkzNmJjOGM0ZA'>Chicago Sports Network</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/discovery/index.m3u8'>Discovery Channel</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/disney/index.m3u8'>Disney Channel</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTcxNTc4MDQwOTI6Y2RubGl2ZXR2LnR2OjEzMjE1YjM4YTgzNDMzMDkuYjA4YTBiYmQ5MDg5ZDYwNzJhNzFlOWNhY2FlNmEwYzZkOGRiMWJkZWU3MjMwMDg3ZDY5ZWFlOWNhYzY0YWM1OQ'>Chicago Sports Network</a></td><td>HTTP Error (503)</td></tr>
 <tr><td><a href='https://cache0.wonvt.st/live/0sw6uxy1c6ro7z0wmk5ex/master.m3u8'>Disney XD</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8'>ESPNEWS</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/270.ts'>FX Movie Channel</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/history/index.m3u8'>History Channel</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts'>INSP</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/id/index.m3u8'>Investigation Discovery</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8'>NBC</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTcxMDIwMDYyOTE6Y2RubGl2ZXR2LnR2OmI2MWRjMzZmMDAzOTc5ODEuNjg4OTM2OWU0ZGM5MmQwMThmMDE1ZGY4YjA1Yzk2NzAyNDcwMTU0ZGU1MDJmODVjOTU5ZTVjY2VhYTdmMDdjZQ'>NHL Network</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/natgeo/index.m3u8'>Nat Geo</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='http://212.5.144.156:8080/nickjr/index.m3u8'>Nick Jr</a></td><td>HTTP Error (403)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTcxMDIwMDgxMjE6Y2RubGl2ZXR2LnR2OmM5MjgyNDNjNWJlM2JmYTAuN2RmYzIyOGNhODE0YTc2NGQ5ZDlhZWUxN2Q2NzVjYjMyNjAyZjI3MWJlNzFiNDRkNzlmNTY5ZGM1YTA3NmMwYg'>Space City Home Network</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTcxMDIwMDgzMzA6Y2RubGl2ZXR2LnR2OjU5ZGM1ZGQ4MjU1NzJmMTAuZGZiNDA2YmJiZWJjNzA3Y2FiZDMyN2U0OTVhMWMxYmM1YjE0ZGViZDM3MzQ1MmZkMGI4ZDliOWYyNTBmMzYxYg'>SportsNet New York</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTcxMDIwMDkxMzg6Y2RubGl2ZXR2LnR2OjY1YTkxZTY5MTA5ODllODMuNzg4NTg2ZmYyNjdmODExZjAzOTljYzZiNTBiZjY4MWQxODkxMmZmYzY5NmE3ODA3MDY4YjY0MmU1NWY4Yjc4ZQ'>TNT Sports 4</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTcxMDIwMDk1NzU6Y2RubGl2ZXR2LnR2OjQ4MWUxZTlkZmEwY2U5MjUuZDIyODI2YzE3NzAwYzNhZjc0OGQ5OTcwNDc4ZjdjYmU5MGQ1YjZmOTVkNDlmM2QxZDU0NmNkYjEyMGM3MGI5Mw'>TSN 5</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTcxNTc4MDQ2NTQ6Y2RubGl2ZXR2LnR2OjE0MTMwN2YwZGM1OGM5ZjkuM2ZjYTllMDkxZTkyMWYxZmJmZjI3MWM0MjUyYmZmY2I3NjdiZTk0MDU0ZDk5OGU5NzQzNWQ4YmQyMDhmYzcwOA'>NHL Network</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTcxNTc4MDY1OTA6Y2RubGl2ZXR2LnR2OmNhOWE3NmEzYjQxMDgxOTQuNDNlZTk3YzE5Zjk0YWM4NGYyMDU3ZGEyZTg1ZDhmMzdkNzE1YmNjMGY3MDQ4MTg1MjAzOTYxZWE2MDQxOWYwZQ'>Space City Home Network</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTcxNTc4MDY4MDY6Y2RubGl2ZXR2LnR2OjMyMzJiMTA0ZDg1ZjE2NDkuMDQxZjNiYzA3ZTMxMWVhMmQ3ODBiYzNjZjRiYTk1ZWM0YjM0YWIwNzU3YzFkMzMxNjRjNjdjMzI0MmVhMDNjMQ'>SportsNet New York</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTcxNTc4MDc4MjM6Y2RubGl2ZXR2LnR2OjJjMmYwMTQ4MTg0MTE5OWMuY2JjN2MwNTU5NTdjODQxZjA2MWU4MmJkOThhNjAwYWY2YzIzMzUxNWQ4MmQxY2NlYWQ1MzFmY2IxN2YyMjBkNA'>TSN 4</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTcxNTc4MDgwNTA6Y2RubGl2ZXR2LnR2OjMwNzRmNGE0NmVlYTQ0MWIuNDQ4YTQ5NmE4MzFmMTRmMjZjNTIwMjA0Y2E0MGIyNDI4ZmNmNDg4YzNmMTBlMzY2OTY4OWMyMWEwY2M4ZTczYg'>TSN 5</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTcxNTc4MDgyNjA6Y2RubGl2ZXR2LnR2OmQ3M2RlYWIyODFlMmNkN2MuZWJlNmIwOGM1NzFlNTExNGRjNDhhZDU1NTllZDBjMWQ5YTNmZTM3NmRkN2ViNDQ1MDI0MjVmNzcyODE3OTQ5ZQ'>TV ONE</a></td><td>HTTP Error (503)</td></tr>
 </table>
 </div>
 
