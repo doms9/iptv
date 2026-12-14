@@ -600,8 +600,8 @@ https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTcyMzg4MDY4NTg6Y2RubGl2ZXR2LnR2OmVlNzQwYTNhMzA5YTMzOGIuZjEwZGRkY2U2NDkyMjI4OTJlZmI5MzcwNTY4MjY5ZWVmZTU4ZmQ5NDcxMWVjMDBkNzg4ODgyMjI1MTgzZDliMQ
 
-#EXTINF:-1 tvg-chno="189" tvg-id="WLTV-DT.us_locals1" tvg-name="Univision Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11118_dark_360w_270h.png" group-title="TV",Univision Network
-http://168.228.44.241:9997/play/a01n/index.m3u8
+#EXTINF:-1 tvg-chno="189" tvg-id="Canal.Univisión.(Latinoamérica).sv" tvg-name="Univisión" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11118_dark_360w_270h.png" group-title="TV",Univisión
+http://190.123.76.22:8002/play/a06v/index.m3u8
 
 #EXTINF:-1 tvg-chno="190" tvg-id="USA.Network.HD.us2" tvg-name="USA Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11207_dark_360w_270h.png" group-title="TV",USA Network
 https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8
