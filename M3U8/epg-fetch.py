@@ -30,6 +30,7 @@ EPG_URLS = [
         # "IE1",
         # "PEACOCK1",
         "PLEX1",
+        "SV1",
         "UK1",
         "US2",
         "US_LOCALS1",
