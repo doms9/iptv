@@ -1,5 +1,6 @@
 import asyncio
 import re
+from collections.abc import KeysView
 from functools import partial
 from urllib.parse import urljoin
 
@@ -27,7 +28,7 @@ SPORT_URLS = {
         # "MMA",
         "NBA",
         "NFL",
-        # "NHL",
+        "NHL",
         # "Soccer",
     ]
 }
@@ -51,8 +52,6 @@ async def process_event(
 
     page.on("request", handler)
 
-    event_name = "Sporting Event"
-
     try:
         resp = await page.goto(
             url,
@@ -62,21 +61,17 @@ async def process_event(
 
         if not resp or not resp.ok:
             log.error(f"URL {url_num}) Status Code: {resp.status if resp else 'None'}")
-            return event_name, None
-
-        event_name_elem = page.locator("h1.match-head")
-
-        event_name = await event_name_elem.inner_text(timeout=1_250)
+            return
 
         try:
-            ifr = page.locator("iframe.embed-responsive-item")
+            ifr = page.locator("iframe#player")
 
             await ifr.wait_for(timeout=1_250)
 
             ifr_src = await ifr.get_attribute("src")
         except TimeoutError:
             log.warning(f"URL {url_num}) No iframe found.")
-            return event_name, None
+            return
 
         await page.goto(
             ifr_src,
@@ -84,22 +79,13 @@ async def process_event(
             timeout=2_250,
         )
 
-        try:
-            btn = page.locator(".vjs-big-play-button").first
-
-            await btn.dblclick(force=True, timeout=3_000)
-
-        except TimeoutError:
-            log.warning(f"URL {url_num}) Failed to play source")
-            return event_name, None
-
         wait_task = asyncio.create_task(got_one.wait())
 
         try:
             await asyncio.wait_for(wait_task, timeout=5)
         except TimeoutError:
             log.warning(f"URL {url_num}) Timed out waiting for M3U8.")
-            return event_name, None
+            return
 
         finally:
             if not wait_task.done():
@@ -113,20 +99,20 @@ async def process_event(
         if captured:
             if "indianservers" in captured[0].lower():
                 log.warning(f"URL {url_num}) Unsuitable M3U8 link captured.")
-                return event_name, None
+                return
 
             log.info(f"URL {url_num}) Captured M3U8")
 
-            return event_name, captured[0]
+            return captured[0]
     except Exception as e:
         log.warning(f"URL {url_num}) {e}")
-        return event_name, None
+        return
 
     finally:
         page.remove_listener("request", handler)
 
 
-async def get_events(cached_links: set[str]) -> list[Event]:
+async def get_events(cached_keys: KeysView[str]) -> list[Event]:
     now = Time.rn()
 
     tasks = [network.request(url, log=log) for url in SPORT_URLS.values()]
@@ -140,40 +126,42 @@ async def get_events(cached_links: set[str]) -> list[Event]:
     ):
         return events
 
-    start_dt = now.delta(hours=-3)
-    end_dt = now.delta(minutes=5)
+    start_ts = now.delta(minutes=-30).timestamp()
+    end_ts = now.delta(minutes=30).timestamp()
 
-    date_ptrn = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}Z", re.I)
+    name_ptrn = re.compile(r"^\/match\/\d*-")
 
     for soup, url in soups:
         sport = next((k for k, v in SPORT_URLS.items() if v == url), "Live Event")
 
-        for event in soup.css("a.matches"):
+        for event in soup.css("section.lgs > a"):
             if not (href := event.attributes.get("href")):
                 continue
 
-            elif (link := urljoin(BASE_URL, href)) in cached_links:
+            elif not (event_ts := event.attributes.get("data-ts")):
                 continue
 
-            if (scr_elem := event.css_first("script")) and (
-                match := date_ptrn.search(scr_elem.text(strip=True))
-            ):
-                event_dt = Time.fromisoformat(match[0]).to_tz("EST")
+            event_ts = float(event_ts)
 
-            elif event.css_first("span.status-badge.badge.bg-success"):
-                event_dt = now
-
-            else:
+            if not name_ptrn.search(href):
                 continue
 
-            if not start_dt <= event_dt <= end_dt:
+            name_id = name_ptrn.sub("", href)
+
+            name = " ".join(i.capitalize() for i in name_id.split("-"))
+
+            if not start_ts <= event_ts <= end_ts:
+                continue
+
+            elif f"[{sport}] {name} ({TAG})" in cached_keys:
                 continue
 
             events.append(
                 Event(
                     sport=sport,
-                    link=link,
-                    timestamp=event_dt.timestamp(),
+                    name=name,
+                    link=urljoin(BASE_URL, href),
+                    event_ts=event_ts,
                 )
             )
 
@@ -182,8 +170,6 @@ async def get_events(cached_links: set[str]) -> list[Event]:
 
 async def scrape(browser: Browser) -> None:
     cached_sources = CACHE_FILE.load()
-
-    cached_links = {entry["link"] for entry in cached_sources.values()}
 
     valid_sources = {k: v for k, v in cached_sources.items() if v["source"]}
 
@@ -195,7 +181,7 @@ async def scrape(browser: Browser) -> None:
 
     log.info(f'Scraping from "{BASE_URL}"')
 
-    if events := await get_events(cached_links):
+    if events := await get_events(cached_sources.keys()):
         log.info(f"Processing {len(events)} URL(s)")
 
         async with network.event_context(browser) as context:
@@ -208,23 +194,22 @@ async def scrape(browser: Browser) -> None:
                         page=page,
                     )
 
-                    name, source = await network.safe_process(
+                    source = await network.safe_process(
                         handler,
                         url_num=i,
-                        timeout_return=(None, None),
                         semaphore=network.PW_S,
                         log=log,
                     )
 
-                    tvg_id, logo = leagues.get_tvg_info(ev.sport, name)
+                    tvg_id, logo = leagues.get_tvg_info(ev.sport, ev.name)
 
-                    key = f"[{ev.sport}] {name} ({TAG})"
+                    key = f"[{ev.sport}] {ev.name} ({TAG})"
 
                     entry = {
                         "source": source,
                         "logo": logo,
                         "refer": BASE_URL,
-                        "timestamp": ev.timestamp,
+                        "timestamp": ev.event_ts,
                         "tvg-id": tvg_id or "Live.Event.us",
                         "link": ev.link,
                     }
