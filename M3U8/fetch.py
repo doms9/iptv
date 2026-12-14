@@ -115,6 +115,7 @@ async def main() -> None:
                 # asyncio.create_task(gsports.scrape(hdl_brwsr)),
                 asyncio.create_task(sportspass.scrape(hdl_brwsr)),
                 asyncio.create_task(streamtp.scrape(hdl_brwsr)),
+                asyncio.create_task(streamxhd.scrape(hdl_brwsr)),
                 # asyncio.create_task(kingdome.scrape(hdl_brwsr)),
             ]
 
@@ -129,7 +130,6 @@ async def main() -> None:
                 asyncio.create_task(stream85x.scrape()),
                 # asyncio.create_task(streamfree.scrape()),
                 asyncio.create_task(streamgate.scrape()),
-                asyncio.create_task(streamxhd.scrape()),
                 asyncio.create_task(tvf90.scrape()),
                 asyncio.create_task(webcast.scrape()),
                 # asyncio.create_task(xyz2.scrape()),
