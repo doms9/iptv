@@ -3,7 +3,9 @@ from collections import defaultdict
 from collections.abc import KeysView
 from functools import partial
 from typing import Any
-from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urljoin, urlsplit, urlunsplit
+
+from playwright.async_api import Browser
 
 from .utils import Cache, Event, Time, get_logger, leagues, network
 
@@ -18,37 +20,6 @@ CACHE_FILE = Cache(TAG, exp=14_400)
 API_FILE = Cache(f"{TAG}-api", exp=19_800)
 
 BASE_URL = "https://la18tv.su"
-
-
-async def process_event(url: str, url_num: int) -> str | None:
-    if not (
-        event_data := await network.request(
-            url,
-            url_num,
-            headers={
-                "Referer": BASE_URL,
-                "Sec-Fetch-Dest": "iframe",
-                "Sec-Fetch-Mode": "navigate",
-                "Sec-Fetch-Site": "same-origin",
-            },
-            log=log,
-        )
-    ):
-        return
-
-    valid_m3u8 = re.compile(r'"src"\s?:"([^"]*)"', re.I)
-
-    if not (match := valid_m3u8.search(event_data.text)):
-        log.warning(f"URL {url_num}) No M3U8 found")
-        return
-
-    splits = urlsplit(match[1])
-
-    params = [(k, v) for k, v in parse_qsl(splits.query) if k.lower() != "ip"]
-
-    log.info(f"URL {url_num}) Captured M3U8")
-
-    return urlunsplit(splits._replace(query=urlencode(params)))
 
 
 async def get_events(cached_keys: KeysView[str]) -> list[Event]:
@@ -146,7 +117,7 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
     return events
 
 
-async def scrape() -> None:
+async def scrape(browser: Browser) -> None:
     cached_sources = CACHE_FILE.load()
 
     valid_sources = {k: v for k, v in cached_sources.items() if v["source"]}
@@ -162,38 +133,42 @@ async def scrape() -> None:
     if events := await get_events(cached_sources.keys()):
         log.info(f"Processing {len(events)} URL(s)")
 
-        for i, ev in enumerate(events, start=1):
-            handler = partial(
-                process_event,
-                url=ev.link,
-                url_num=i,
-            )
+        async with network.event_context(browser) as context:
+            for i, ev in enumerate(events, start=1):
+                async with network.event_page(context) as page:
+                    handler = partial(
+                        network.process_event,
+                        url=ev.link,
+                        url_num=i,
+                        page=page,
+                        log=log,
+                    )
 
-            source = await network.safe_process(
-                handler,
-                url_num=i,
-                semaphore=network.HTTP_S,
-                log=log,
-            )
+                    source = await network.safe_process(
+                        handler,
+                        url_num=i,
+                        semaphore=network.HTTP_S,
+                        log=log,
+                    )
 
-            key = f"[{ev.sport}] {ev.name} ({TAG})"
+                    key = f"[{ev.sport}] {ev.name} ({TAG})"
 
-            tvg_id, logo = leagues.get_tvg_info(ev.sport, ev.name)
+                    tvg_id, logo = leagues.get_tvg_info(ev.sport, ev.name)
 
-            entry = {
-                "source": source,
-                "logo": logo,
-                "refer": ev.link,
-                "timestamp": ev.timestamp,
-                "tvg-id": tvg_id or "Live.Event.us",
-            }
+                    entry = {
+                        "source": source,
+                        "logo": logo,
+                        "refer": ev.link,
+                        "timestamp": ev.timestamp,
+                        "tvg-id": tvg_id or "Live.Event.us",
+                    }
 
-            cached_sources[key] = entry
+                    cached_sources[key] = entry
 
-            if source:
-                valid_count += 1
+                    if source:
+                        valid_count += 1
 
-                urls[key] = entry
+                        urls[key] = entry
 
         log.info(f"Collected and cached {valid_count - cached_count} new event(s)")
 
