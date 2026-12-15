@@ -6,17 +6,17 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-14 05:16 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-15 05:32 UTC
 
 <h3>✅ Working Streams: 193<br>❌ Dead Streams: 6</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
-<tr><td><a href='http://12.186.20.98:5004/auto/v30.3'>MeTV</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTcyMzg4MDM4OTI6Y2RubGl2ZXR2LnR2OmZjZmU3YWVkODU4NzhjMzguMTQzNmQyMmNmZWZjNDczNGNlZDNjMjg0OGMyNTc3N2I3NjhmODI0YjI3ZWQwNjI4MGM3ZTQ1MzdlNTY5MTg3Nw'>NHL Network</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTcyMzg4MDUxMzQ6Y2RubGl2ZXR2LnR2OjhiNDk4YTk2MDdjNjNjNTEuZWI4YzY1YTczYTQxMzU2NTk2NmY1NDk0ZjNmZDAyYTA4NzJjNDEyZGMwMGExMWE3MTNjMTg4MWUxYmVlODM0Nw'>Sky Sports Racing</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTcyMzg4MDU5NTI6Y2RubGl2ZXR2LnR2OjhiNTA4ZGUwNjU3OWFhNWUuYzk4ZDI0M2M4Yjk1MjgzYjhhZDc1YTlhOTRkZTQxZDY0NjFjYWIzYzIzMmM1ZDRhNWNhOTk3YzI0YmEzM2EwMw'>TNT Sports 2</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTcyMzg4MDYzMDI6Y2RubGl2ZXR2LnR2OmI2ODFjNTA5OGQ1ZmY1MDEuNzdkMWMwYjcxMmM2MTVjNWM4YjZjM2IxYmIyOTQ4NjM4NTQ1Njc3MjFmNzVlN2IwOTZiZTE5MGZlMzEyMmE4Mg'>TNT Sports 4</a></td><td>HTTP Error (503)</td></tr>
-<tr><td><a href='http://168.228.44.241:9997/play/a01n/index.m3u8'>Univision Network</a></td><td>cURL Error (28)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTczMTk4MDQ0NjA6Y2RubGl2ZXR2LnR2OjdiODcxMDIyNzk2NjliODUuZWQxMzIyNjFlZDM2MWRmNmZkYjE3MDk0MjI5NTk0YWM5YjViN2Q0OGNkYTRiZjM1YmIyNGIwYjY5NDRkMTRlOA'>ESPNEWS</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTczMTk4MDUyODA6Y2RubGl2ZXR2LnR2OmE2NzIwZTY3OGE3ZDRhMGMuMWM4MjIwNGViY2Q4OWRjMjk4MGVmODViNmY0MGM1OGEwM2Y2ZTI2MDkzODNmY2Y1Y2FkYmE1NDJjNTdjZjQ4MQ'>NHL Network</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTczMTk4MDYxMDY6Y2RubGl2ZXR2LnR2OjRjZmFmODBlMGVlZDgzNjguMDUwOGU0ZGVkNDY0MTA5OGMwNGYxMDJhYzUyOTQxYTQ4YWEwZDIyN2Q2ZTkyNDBmYmFiNDQxNmY0Nzk2YjliYQ'>Sky Sports Golf</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTczMTk4MDczNDI6Y2RubGl2ZXR2LnR2OjU5ZTljNjUyNTY0MGZiZjQuYWRkNzBjODUyMmIzYzBiZTliMTk4YThlNjg2ODQyZWE3MGM3N2JmNWZmN2RjNGRlMzViZDRiODY2OTc1MTgwMg'>SportsNet New York</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTczMTk4MDc5NDA6Y2RubGl2ZXR2LnR2OmI3NmI0MTlhNzU2ZWQzOGMuMjdjNWE5ZjdmZGE1MGY5M2RmYTZlZDU5MGI5ZTcxNWZlNjZkMzI3MTExMmI1MjBkYjBhYmZhYjQ0MjI3NzlmYg'>TNT Sports 3</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTczMTk4MDg1Njk6Y2RubGl2ZXR2LnR2OjVjNmE5ZmI5MjkzOWQ0N2QuNmExYWViNGUwN2JhYzFlNTZjZDdkYjEzM2VkMzZjMjhkYzlhMGNjODBhMGJkNzJjY2RkMGJjMjA5NjI4NDFiNQ'>TSN 5</a></td><td>HTTP Error (503)</td></tr>
 </table>
 </div>
 
