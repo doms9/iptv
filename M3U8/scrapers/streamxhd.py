@@ -1,6 +1,6 @@
 from collections.abc import KeysView
 from functools import partial
-from urllib.parse import urljoin
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 from playwright.async_api import Browser
 
@@ -15,6 +15,14 @@ TAG = "STRMXHD"
 CACHE_FILE = Cache(TAG, exp=19_800)
 
 BASE_URL = "https://streamxhd1.com"
+
+
+def clean(s: str) -> str:
+    splits = urlsplit(s)
+
+    params = [(k, v) for k, v in parse_qsl(splits.query) if k.lower() != "ip"]
+
+    return urlunsplit(splits._replace(query=urlencode(params)))
 
 
 async def get_events(cached_keys: KeysView[str]) -> list[Event]:
@@ -124,6 +132,8 @@ async def scrape(browser: Browser) -> None:
 
                     if source:
                         valid_count += 1
+
+                        entry["source"] = clean(entry["source"])
 
                         urls[key] = entry
 

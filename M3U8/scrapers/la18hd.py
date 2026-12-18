@@ -3,7 +3,7 @@ from collections import defaultdict
 from collections.abc import KeysView
 from functools import partial
 from typing import Any
-from urllib.parse import parse_qsl, urljoin, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 from playwright.async_api import Browser
 
@@ -20,6 +20,14 @@ CACHE_FILE = Cache(TAG, exp=14_400)
 API_FILE = Cache(f"{TAG}-api", exp=19_800)
 
 BASE_URL = "https://la18tv.su"
+
+
+def clean(s: str) -> str:
+    splits = urlsplit(s)
+
+    params = [(k, v) for k, v in parse_qsl(splits.query) if k.lower() != "ip"]
+
+    return urlunsplit(splits._replace(query=urlencode(params)))
 
 
 async def get_events(cached_keys: KeysView[str]) -> list[Event]:
@@ -167,6 +175,8 @@ async def scrape(browser: Browser) -> None:
 
                     if source:
                         valid_count += 1
+
+                        entry["source"] = clean(entry["source"])
 
                         urls[key] = entry
 
