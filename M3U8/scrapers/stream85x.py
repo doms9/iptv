@@ -23,9 +23,11 @@ def decode(data: list[tuple[int, str]], z: int) -> str:
 
     for _, encoded in sorted(data, key=lambda e: e[0]):
         dec = base64.b64decode(encoded).decode("latin-1")
+
         digits = re.sub(r"[^0-9]", "", dec)
 
         code = int(digits) - z if digits else 0
+
         result.append(chr(code & 0xFFFF))
 
     return "".join(result)
