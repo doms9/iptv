@@ -114,7 +114,7 @@ async def main() -> None:
             pw_tasks = [
                 # asyncio.create_task(gsports.scrape(hdl_brwsr)),
                 asyncio.create_task(la18hd.scrape(hdl_brwsr)),
-                asyncio.create_task(sportspass.scrape(hdl_brwsr)),
+                # asyncio.create_task(sportspass.scrape(hdl_brwsr)),
                 asyncio.create_task(stream85x.scrape(hdl_brwsr)),
                 asyncio.create_task(streamtp.scrape(hdl_brwsr)),
                 asyncio.create_task(streamxhd.scrape(hdl_brwsr)),
