@@ -6,13 +6,18 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-22 09:26 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-22 20:30 UTC
 
-<h3>✅ Working Streams: 167<br>❌ Dead Streams: 8</h3>
+<h3>✅ Working Streams: 162<br>❌ Dead Streams: 13</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
-<tr><td><a href='http://23.237.104.106:8080/USA_MTV/index.m3u8'>MTV</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='http://212.5.144.156:8080/discovery/index.m3u8'>Discovery Channel</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='http://212.5.144.156:8080/disney/index.m3u8'>Disney Channel</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='http://212.5.144.156:8080/history/index.m3u8'>History Channel</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='http://212.5.144.156:8080/id/index.m3u8'>Investigation Discovery</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='http://12.186.20.98:5004/auto/v30.3'>MeTV</a></td><td>HTTP Error (503)</td></tr>
+<tr><td><a href='http://212.5.144.156:8080/natgeo/index.m3u8'>Nat Geo</a></td><td>HTTP Error (403)</td></tr>
+<tr><td><a href='http://212.5.144.156:8080/nickjr/index.m3u8'>Nick Jr</a></td><td>HTTP Error (403)</td></tr>
 <tr><td><a href='http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8'>Sky Sports Action</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8'>Sky Sports F1</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8'>Sky Sports Premier League</a></td><td>HTTP Error (404)</td></tr>
