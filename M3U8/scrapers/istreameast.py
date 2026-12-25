@@ -15,7 +15,7 @@ TAG = "iSTRMEAST"
 
 CACHE_FILE = Cache(TAG, exp=14_400)
 
-BASE_URL = "https://streameast.cool"
+BASE_URL = "https://streameast.cool/v2"
 
 
 async def process_event(url: str, url_num: int) -> tuple[str | None, str | None]:
