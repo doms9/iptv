@@ -6,9 +6,16 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-26 19:01 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-26 23:56 UTC
 
-<h3>✅ Working Streams: 174<br>❌ Dead Streams: 0</h3>
+<h3>✅ Working Streams: 170<br>❌ Dead Streams: 4</h3>
+<table>
+<tr><th>Channel</th><th>Error (Code)</th></tr>
+<tr><td><a href='https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8'>CBS</a></td><td>HTTP Error (502)</td></tr>
+<tr><td><a href='https://cache0.wonvt.st/live/00l9cyk0hoy9rx0kp05s0/master.m3u8'>History Channel</a></td><td>HTTP Error (502)</td></tr>
+<tr><td><a href='https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8'>NBC</a></td><td>HTTP Error (502)</td></tr>
+<tr><td><a href='https://cache0.wonvt.st/live/0hiq6c61a1o18r1kmwr4v/master.m3u8'>SportsNet New York</a></td><td>HTTP Error (502)</td></tr>
+</table>
 </div>
 
 ---
