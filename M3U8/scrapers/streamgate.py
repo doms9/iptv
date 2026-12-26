@@ -25,7 +25,7 @@ API_FILE = Cache(f"{TAG}-api", exp=28_800)
 BASE_URL = "https://embedme.st"
 
 SPORT_ENDPOINTS = {
-    # "cfb",
+    "cfb",
     # "mlb",
     "nba",
     "nfl",

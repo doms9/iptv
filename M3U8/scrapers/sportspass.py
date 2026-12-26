@@ -17,7 +17,7 @@ TAG = "SPRTSPASS"
 
 CACHE_FILE = Cache(TAG, exp=14_400)
 
-BASE_URL = "https://streameast.how"
+BASE_URL = "https://streamseast.team"
 
 SPORT_URLS = {
     sport: urljoin(BASE_URL, sport.lower())
