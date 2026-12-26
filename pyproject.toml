@@ -4,9 +4,9 @@ version = "0.0.9"
 requires-python = ">=3.13"
 dependencies = [
     "adblock>=0.6.0",
-    "httpx[http2]>=0.28.1",
-    "playwright>=1.64.0",
-    "pycryptodome>=4.0.0",
+    "httpx[http2]>=0.29.0",
+    "playwright>=1.66.1",
+    "pycryptodome>=4.8.0",
     "selectolax>=1.0.0",
     "tzdata>=2026.5",
 ]
