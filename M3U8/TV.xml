@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv><channel id="ABCNewsSydney.au">
     <display-name lang="en">ABC News Sydney</display-name>
-    <icon src="https://images.open-epg.com/x1541.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/australia/abc-news-au.png" />
   </channel>
   <channel id="News24.au">
     <display-name lang="en">News24</display-name>
@@ -4843,17 +4843,17 @@
     <display-name lang="en">TSN 5</display-name>
   </channel>
   <channel id="CBC.News.Network.HD.ca2">
-    <icon src="http://dtil.tmsimg.com/assets/s75971_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/cbc-news-network-ca.png" />
     <icon src="http://dtil.tmsimg.com/assets/s75971_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">CBC News Network HD</display-name>
   </channel>
   <channel id="DW.HD.ca2">
-    <icon src="http://dtil.tmsimg.com/assets/s105247_ll_h9_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/international/dw-int.png" />
     <icon src="http://dtil.tmsimg.com/assets/s105247_ll_h9_aa.png?w=360&amp;h=270" />
     <display-name lang="en">DW HD</display-name>
   </channel>
   <channel id="TSN.3.ca2">
-    <icon src="https://dtil.tmsimg.com/assets/s90118_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png" />
     <icon src="http://dtil.tmsimg.com/assets/s90118_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">TSN 3</display-name>
   </channel>
@@ -14220,7 +14220,7 @@
   </programme>
   <channel id="Telemundo.co">
     <display-name lang="es">Telemundo</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s64835_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/argentina/telemundo-international-ar.png" />
     <icon src="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/52/6523670_1160A8714A70955D.png" />
     </channel>
   <programme start="20261225183000 +0000" stop="20261225192500 +0000" channel="Telemundo.co">
@@ -16678,7 +16678,7 @@
     </channel>
     <channel id="Flo.Events.Dummy.us">
         <display-name lang="en">Flo Events</display-name>
-        <icon src="https://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&amp;h=270" />
+        <icon src="https://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=512&amp;h=270" />
     </channel>
     <channel id="Fox.Live.Now.Dummy.us">
         <display-name lang="en">Fox Live Now</display-name>
@@ -24171,7 +24171,7 @@
   </programme>
   <channel id="NHK.WORLD-JAPAN.fr">
     <display-name lang="fr">NHK WORLD-JAPAN</display-name>
-  <icon src="https://images.open-epg.com/x1028.png" /></channel>
+  <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/international/nhk-world-japan-int.png" /></channel>
   <programme channel="NHK.WORLD-JAPAN.fr" start="20261225000000 +0000" stop="20261225001500 +0000">
     <title lang="fr">NHK Newsline</title>
     <category lang="fr">Journal</category>
@@ -27362,7 +27362,7 @@
   </programme>
   <channel id="plex.tv.ION.plex">
     <display-name lang="en">ION</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s18633_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ion-television-us.png" />
     <icon src="https://metadata-static.plex.tv/9/gracenote/9322b99c68ea9f7ccdc1c35de389fe0b.jpg" />
     </channel>
   <channel id="plex.tv.Hallmark.Movies.&amp;.More.plex">
@@ -27372,17 +27372,17 @@
     </channel>
   <channel id="plex.tv.Game.Show.Central.plex">
     <display-name lang="en">Game Show Central</display-name>
-    <icon src="https://images.open-epg.com/43025.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/misc/vod/game-show-central-vod-us.png" />
     <icon src="https://image.tmdb.org/t/p/original/bELRHHSIauXcbJMo2rwU45Kb9OS.jpg" />
     </channel>
   <channel id="plex.tv.NBC.Sports.NOW.plex">
     <display-name lang="en">NBC Sports NOW</display-name>
-    <icon src="https://images.open-epg.com/52470.png" />
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/3407281be3ae95939749/s114140_dark_360w_270h.png" />
     <icon src="https://metadata-static.plex.tv/0/gracenote/04e16a3a54102369935c27dc93d53df0.jpg" />
     </channel>
   <channel id="plex.tv.Tennis.Channel.2.plex">
     <display-name lang="en">Tennis Channel 2</display-name>
-    <icon src="https://image.xumo.com/v1/channels/channel/99951389/500x500.webp?type=color_onBlack" />
+    <icon src="https://image.xumo.com/v1/channels/channel/99951389/512x512.webp?type=color_onBlack" />
     <icon src="https://provider-static.plex.tv/epg/cms/production/e68f0fa7-4f80-4b75-ba0f-7ff7b912e17f/TC2_Plex_2000X3000_Vertical_Art_.jpg" />
     </channel>
   <channel id="plex.tv.Bounce.XL.plex">
@@ -27392,7 +27392,7 @@
     </channel>
   <channel id="plex.tv.NBC.News.NOW.plex">
     <display-name lang="en">NBC News NOW</display-name>
-    <icon src="https://images.open-epg.com/49287.png" />
+    <icon src="https://logos.json.schedulesdirect.org/stationLogos/b413205d8c868193274e/s114174_dark_360w_270h.png" />
     <icon src="https://metadata-static.plex.tv/9/gracenote/9d8afa2f4ad1e131fe022f1260171f3b.jpg" />
     </channel>
   <channel id="plex.tv.CNN.Headlines.plex">
@@ -27402,12 +27402,12 @@
     </channel>
   <channel id="plex.tv.BBC.News.(North.America).plex">
     <display-name lang="en">BBC News (North America)</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s101449_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s101449_ll_h15_ac.png?w=512&amp;h=270" />
     <icon src="https://metadata-static.plex.tv/4/gracenote/4109d51eea7d95a05383c5df901ac6ac.jpg" />
     </channel>
   <channel id="plex.tv.beIN.SPORTS.XTRA.plex">
     <display-name lang="en">beIN SPORTS XTRA</display-name>
-    <icon src="https://images.open-epg.com/55502.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/bein-sports-xtra-us.png" />
     <icon src="https://provider-static.plex.tv/epg/cms/production/07107054-f04d-4a9d-a044-503b4406ef80/CLAIM_-_XTRA_Evergreen_2000x3000.jpg" />
     </channel>
   <channel id="plex.tv.Willow.Sports.plex">
@@ -27417,7 +27417,7 @@
     </channel>
   <channel id="plex.tv.Newsmax2.plex">
     <display-name lang="en">Newsmax2</display-name>
-    <icon src="https://images.open-epg.com/54787.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/newsmax2-us.png" />
     <icon src="https://provider-static.plex.tv/epg/cms/production/4c01bf97-f13c-44f6-ac42-a662bb97cd43/N2_Vertical_Cover_Art_RDX_VERT.jpg" />
     </channel>
   <channel id="plex.tv.The.Reuters.60.plex">
@@ -27437,22 +27437,22 @@
     </channel>
   <channel id="plex.tv.Yahoo.Finance.plex">
     <display-name lang="en">Yahoo Finance</display-name>
-    <icon src="https://images.open-epg.com/45015.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/misc/vod/yahoo-finance-vod.png" />
     <icon src="https://provider-static.plex.tv/epg/images/thumbnails/yahoo-finance.jpg" />
     </channel>
   <channel id="plex.tv.ACCDN.plex">
     <display-name lang="en">ACCDN</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s124806_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s124806_ll_h15_aa.png?w=512&amp;h=270" />
     <icon src="https://provider-static.plex.tv/epg/cms/production/ced871ba-6f6c-4595-8709-10c7802c8f32/ACCDN-Logo-2000x3000_-_Mathew_Carstens.jpg" />
     </channel>
   <channel id="plex.tv.Euronews.plex">
     <display-name lang="en">Euronews</display-name>
-    <icon src="https://dtil.tmsimg.com/assets/s59421_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/euro-news-ca.png" />
     <icon src="http://www.tmsimg.com/assets/p32162782_i_s2_aa.jpg" />
     </channel>
   <channel id="plex.tv.FRANCE.24.plex">
     <display-name lang="en">FRANCE 24</display-name>
-    <icon src="https://images.open-epg.com/x64.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/france-24-fr.png" />
     <icon src="https://provider-static.plex.tv/epg/cms/production/cdf8d230-53f7-4832-9bc5-c8d8c2451635/france24fastenglish_artwork_vertical-v4_-_David_COURET.jpg" />
     </channel>
   <programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="plex.tv.ION.plex">
@@ -51131,7 +51131,7 @@
   </programme>
   <channel id="Canal.Univisión.(Latinoamérica).sv">
     <display-name lang="es">Canal Univisión (Latinoamérica)</display-name>
-    <icon src="https://images.open-epg.com/4736.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/univision-us.png" />
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/univision-mediano.png" />
     </channel>
   <programme start="20261225014500 -0600" stop="20261225032500 -0600" channel="Canal.Univisión.(Latinoamérica).sv">
@@ -51360,7 +51360,7 @@
     <title lang="es">Contacto deportivo</title>
   </programme>
   <channel id="DMAX.uk">
-    <icon src="https://dtil.tmsimg.com/assets/s83579_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/dmax-uk.png" />
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3618.png" />
     <display-name lang="en">DMAX</display-name>
   </channel>
@@ -53458,22 +53458,22 @@
     <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
   <channel id="Discovery.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s56905_ll_h15_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/discovery-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s56905_ll_h15_ad.png?w=360&amp;h=270" />
     <display-name lang="en">Discovery Channel HD</display-name>
   </channel>
   <channel id="MeTV.Toons.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s159817_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/me-tv-toons-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s159817_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">MeTV Toons</display-name>
   </channel>
   <channel id="Animal.Planet.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s57394_ll_h9_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/animal-planet-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s57394_ll_h9_ad.png?w=360&amp;h=270" />
     <display-name lang="en">Animal Planet HD</display-name>
   </channel>
   <channel id="HLN.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hln-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">HLN HD</display-name>
   </channel>
@@ -53483,17 +53483,17 @@
     <display-name lang="en">CNBC World</display-name>
   </channel>
   <channel id="truTV.HD.(Pacific).us2">
-    <icon src="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tru-tv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">truTV HD (Pacific)</display-name>
   </channel>
   <channel id="Disney.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59684_ll_h15_ae.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59684_ll_h15_ae.png?w=360&amp;h=270" />
     <display-name lang="en">Disney Channel HD</display-name>
   </channel>
   <channel id="Fox.Business.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s58718_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-business-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s58718_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Fox Business HD</display-name>
   </channel>
@@ -53503,12 +53503,12 @@
     <display-name lang="en">Cinemax Classics</display-name>
   </channel>
   <channel id="SEC.Network.HD.us2">
-    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/sec-network-hz-us.png" />
     <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" />
     <display-name lang="en">SEC Network HD</display-name>
   </channel>
   <channel id="Circle.Country.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s116338_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/circle-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s116338_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Circle Country</display-name>
   </channel>
@@ -53523,12 +53523,12 @@
     <display-name lang="en">ReelzChannel HD</display-name>
   </channel>
   <channel id="Starz.Comedy.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s57569_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/starz-comedy-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s57569_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Starz Comedy HD</display-name>
   </channel>
   <channel id="Weather.Nation.TV.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s72422_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/weathernation-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s72422_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Weather Nation TV HD</display-name>
   </channel>
@@ -53538,12 +53538,12 @@
     <display-name lang="en">Starz Encore Family SD</display-name>
   </channel>
   <channel id="FX.Movie.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s70253_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fxm-movie-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s70253_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">FX Movie Channel HD</display-name>
   </channel>
   <channel id="Discovery.Family.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s67749_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/discovery-family-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s67749_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Discovery Family Channel HD</display-name>
   </channel>
@@ -53553,57 +53553,57 @@
     <display-name lang="en">Create</display-name>
   </channel>
   <channel id="COZI.TV.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s78851_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cozi-tv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s78851_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">COZI TV</display-name>
   </channel>
   <channel id="Hallmark.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s66268_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hallmark-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s66268_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Hallmark Channel HD</display-name>
   </channel>
   <channel id="SNY.SportsNet.New.York.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s50038_ll_h9_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/sny-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s50038_ll_h9_aa.png?w=360&amp;h=270" />
     <display-name lang="en">SNY SportsNet New York HD</display-name>
   </channel>
   <channel id="WE.tv.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59296_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/we-tv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59296_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">WE tv HD</display-name>
   </channel>
   <channel id="Galavision.Cable.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s68367_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/galavision-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s68367_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Galavision Cable Network HD</display-name>
   </channel>
   <channel id="Revolt.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/revolt-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Revolt HD</display-name>
   </channel>
   <channel id="The.Travel.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59303_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/travel-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59303_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">The Travel Channel HD</display-name>
   </channel>
   <channel id="LMN.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s55887_ll_h15_ag.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/lifetime-movies-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s55887_ll_h15_ag.png?w=360&amp;h=270" />
     <display-name lang="en">LMN HD</display-name>
   </channel>
   <channel id="Food.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s50747_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/food-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s50747_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Food Network HD</display-name>
   </channel>
   <channel id="Golf.Channel.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=360&amp;h=270" />
     <display-name lang="en">Golf Channel HD</display-name>
   </channel>
   <channel id="Comet.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s97051_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/comet-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s97051_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Comet</display-name>
   </channel>
@@ -53613,32 +53613,32 @@
     <display-name lang="en">Cinemax Hits</display-name>
   </channel>
   <channel id="Nicktoons.us2">
-    <icon src="https://images.open-epg.com/18924582.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-toons-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s30420_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Nicktoons</display-name>
   </channel>
   <channel id="VH1.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s60046_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/vh1-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s60046_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">VH1 HD</display-name>
   </channel>
   <channel id="BBC.America.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s64492_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/bbc-america-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s64492_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">BBC America HD</display-name>
   </channel>
   <channel id="CBS.News.National.Stream.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s104846_ll_h15_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-news-24-7-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s104846_ll_h15_ad.png?w=360&amp;h=270" />
     <display-name lang="en">CBS News National Stream</display-name>
   </channel>
   <channel id="ESPN2.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s45507_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-2-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s45507_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">ESPN2 HD</display-name>
   </channel>
   <channel id="Bravo.(Pacific).us2">
-    <icon src="https://dtil.tmsimg.com/assets/s10057_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s17610_ll_h15_ag.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s10057_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Bravo (Pacific)</display-name>
   </channel>
@@ -53648,7 +53648,7 @@
     <display-name lang="en">CMT HD</display-name>
   </channel>
   <channel id="Big.Ten.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s58321_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/big-ten-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s58321_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Big Ten Network HD</display-name>
   </channel>
@@ -53658,251 +53658,251 @@
     <display-name lang="en">Cinemax HD (Pacific)</display-name>
   </channel>
   <channel id="truTV.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tru-tv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">truTV HD</display-name>
   </channel>
   <channel id="TBS.HD.us2">
     <display-name lang="en">TBS HD</display-name>
-  <icon src="https://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&amp;h=270" /></channel>
+  <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tbs-us.png" /></channel>
   <channel id="MGM+.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s65687_ll_h15_ag.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/mgm-plus-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s65687_ll_h15_ag.png?w=360&amp;h=270" />
     <display-name lang="en">MGM+ HD</display-name>
   </channel>
   <channel id="Nickelodeon.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59432_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nickelodeon-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59432_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Nickelodeon HD</display-name>
   </channel>
   <channel id="Yes.Network.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Yes Network</display-name>
   </channel>
   <channel id="Positiv.TV.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s34169_ll_h15_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/positiv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s34169_ll_h15_ad.png?w=360&amp;h=270" />
     <display-name lang="en">Positiv TV</display-name>
   </channel>
   <channel id="FXX.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s66379_ll_h9_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fxx-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s66379_ll_h9_aa.png?w=360&amp;h=270" />
     <display-name lang="en">FXX HD</display-name>
   </channel>
   <channel id="CBS.Sports.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59250_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-sports-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59250_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">CBS Sports Network HD</display-name>
   </channel>
   <channel id="TNT.HD.(Pacific).us2">
-    <icon src="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tnt-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">TNT HD (Pacific)</display-name>
   </channel>
   <channel id="Cooking.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s68065_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cooking-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s68065_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Cooking Channel HD</display-name>
   </channel>
   <channel id="FX.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s58574_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fx-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s58574_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">FX HD</display-name>
   </channel>
   <channel id="USA.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/usa-network-ca.png" />
     <icon src="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&amp;h=270" />
     <display-name lang="en">USA Network HD</display-name>
   </channel>
   <channel id="Disney.XD.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s54930_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-xd-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s60006_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Disney XD HD</display-name>
   </channel>
   <channel id="Court.TV.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s111043_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/court-tv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s111043_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Court TV</display-name>
   </channel>
   <channel id="beIN.Sports.USA.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">beIN Sports USA HD</display-name>
   </channel>
   <channel id="Cartoon.Network.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s60048_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cartoon-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s60048_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Cartoon Network HD</display-name>
   </channel>
   <channel id="FS1.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-sports-1-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">FS1 HD</display-name>
   </channel>
   <channel id="E!.Entertainment.Television.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s61812_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/e-entertainment-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s61812_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">E! Entertainment Television HD</display-name>
   </channel>
   <channel id="Nick.Jr.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s82649_ll_h15_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nick-jr-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s82649_ll_h15_ad.png?w=360&amp;h=270" />
     <display-name lang="en">Nick Jr HD</display-name>
   </channel>
   <channel id="PBS.KIDS.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s101364_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/pbs-kids-dash-icon-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s101364_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">PBS KIDS HD</display-name>
   </channel>
   <channel id="Comedy.Central.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s62420_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/comedy-central-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s62420_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Comedy Central HD</display-name>
   </channel>
   <channel id="AdultSwim.com.Cartoon.Network.us2">
-    <icon src="https://images.open-epg.com/x929.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/adult-swim-us.png" />
     <icon src="https://www.adultswim.com/img/as-logo.svg" />
     <display-name lang="en">AdultSwim com Cartoon Network</display-name>
   </channel>
   <channel id="ESPN.Deportes.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s71914_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-deportes-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s71914_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">ESPN Deportes HD</display-name>
   </channel>
   <channel id="ACE.TV.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s137151_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s137151_ll_h15_aa.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s137151_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">ACE TV</display-name>
   </channel>
   <channel id="Destination.America.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s60468_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/destination-america-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s60468_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Destination America HD</display-name>
   </channel>
   <channel id="CBS.Sports.Golazo.Network.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-sports-golazo-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">CBS Sports Golazo Network</display-name>
   </channel>
   <channel id="Crime.and.Investigation.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s61469_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/crime-and-investigation-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s61469_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Crime and Investigation Network HD</display-name>
   </channel>
   <channel id="American.Heroes.Channel.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s78808_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s78808_ll_h15_aa.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s78808_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">American Heroes Channel HD</display-name>
   </channel>
   <channel id="Vice.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/vice-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Vice HD</display-name>
   </channel>
   <channel id="Law.and.Crime.us2">
-    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG0021EGJM.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG0021EGJM.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG0021EGJM.png?w=360&amp;h=270" />
     <display-name lang="en">Law and Crime</display-name>
   </channel>
   <channel id="ACC.Network.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">ACC Network</display-name>
   </channel>
   <channel id="TBS.HD.(Pacific).us2">
-    <icon src="https://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tbs-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s58515_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">TBS HD (Pacific)</display-name>
   </channel>
   <channel id="Bloomberg.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s71799_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/bloomberg-television-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s71799_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Bloomberg HD</display-name>
   </channel>
   <channel id="Turner.Classic.Movies.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s64312_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tcm-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s64312_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Turner Classic Movies HD</display-name>
   </channel>
   <channel id="Starz.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s34941_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/starz-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s34941_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Starz HD</display-name>
   </channel>
   <channel id="CHARGE!.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s102148_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/charge-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s102148_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">CHARGE!</display-name>
   </channel>
   <channel id="Investigation.Discovery.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s65342_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/investigation-discovery-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s65342_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Investigation Discovery HD</display-name>
   </channel>
   <channel id="Disney.Junior.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s74885_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/disney-jr-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s74885_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Disney Junior HD</display-name>
   </channel>
   <channel id="ABC.News.Live.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s113380_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/abc-news-live-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s113380_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">ABC News Live</display-name>
   </channel>
   <channel id="Spectrum.News+.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s133897_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s133897_ll_h15_aa.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s133897_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Spectrum News+</display-name>
   </channel>
   <channel id="Me.TV.Network.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s70436_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/me-tv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s70436_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Me TV Network</display-name>
   </channel>
   <channel id="National.Geographic.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s49438_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/national-geographic-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s49438_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">National Geographic HD</display-name>
   </channel>
   <channel id="MTV.-.Music.Television.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s60964_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/mtv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s60964_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">MTV - Music Television HD</display-name>
   </channel>
   <channel id="ESPN.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">ESPN HD</display-name>
   </channel>
   <channel id="Paramount.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59186_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/paramount-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59186_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Paramount Network HD</display-name>
   </channel>
   <channel id="ESPNEWS.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59976_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espnews-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59976_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">ESPNEWS HD</display-name>
   </channel>
   <channel id="Science.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s57390_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/discovery-science-icon-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s57390_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Science Channel HD</display-name>
   </channel>
   <channel id="Tennis.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tennis-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Tennis Channel HD</display-name>
   </channel>
   <channel id="Cheddar.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s109333_ll_h15_ae.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cheddar-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s109333_ll_h15_ae.png?w=360&amp;h=270" />
     <display-name lang="en">Cheddar</display-name>
   </channel>
@@ -53912,110 +53912,110 @@
     <display-name lang="en">The Weather Channel HD</display-name>
   </channel>
   <channel id="Oprah.Winfrey.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s70388_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/oprah-winfrey-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s70388_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Oprah Winfrey Network HD</display-name>
   </channel>
   <channel id="TNT.HD.us2">
     <display-name lang="en">TNT HD</display-name>
-  <icon src="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&amp;h=270" /></channel>
+  <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tnt-us.png" /></channel>
   <channel id="Universal.Action.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s138446_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s138446_ll_h15_aa.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s138446_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">Universal Action</display-name>
   </channel>
   <channel id="AMC.HD.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s59337_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s59337_ll_h15_ab.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s59337_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">AMC HD</display-name>
   </channel>
   <channel id="Real.Americas.Voice.us2">
-    <icon src="https://images.open-epg.com/51104.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/real-americas-voice-us.png" />
     <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s117378_h15_aa.png" />
     <display-name lang="en">Real Americas Voice</display-name>
   </channel>
   <channel id="NBA.TV.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s45526_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nba-tv-icon-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s45526_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">NBA TV HD</display-name>
   </channel>
   <channel id="NFL.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nfl-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">NFL Network HD</display-name>
   </channel>
   <channel id="Boomerang.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s21883_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s21883_ll_h15_ab.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s21883_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Boomerang</display-name>
   </channel>
   <channel id="History.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s57708_ll_h15_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/history-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s57708_ll_h15_ad.png?w=360&amp;h=270" />
     <display-name lang="en">History HD</display-name>
   </channel>
   <channel id="TLC.HD.(US).us2">
-    <icon src="http://dtil.tmsimg.com/assets/s57391_ll_h15_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tlc-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s57391_ll_h15_ad.png?w=360&amp;h=270" />
     <display-name lang="en">TLC HD (US)</display-name>
   </channel>
   <channel id="NBC.Sports.Philadelphia.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbcsn-philadelphia-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">NBC Sports Philadelphia HD</display-name>
   </channel>
   <channel id="INSP.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s82773_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/insp-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s82773_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">INSP HD</display-name>
   </channel>
   <channel id="Great.Entertainment.Television.us2">
-    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG002QQ7SV.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/GNLZZGG002QQ7SV.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002QQ7SV.png?w=360&amp;h=270" />
     <display-name lang="en">Great Entertainment Television</display-name>
   </channel>
   <channel id="MS.NOW.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002H5PTL.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ms-now-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002H5PTL.png?w=360&amp;h=270" />
     <display-name lang="en">MS NOW HD</display-name>
   </channel>
   <channel id="WORLD.Channel.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">WORLD Channel</display-name>
   </channel>
   <channel id="One.America.News.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/one-america-news-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&amp;h=270" />
     <display-name lang="en">One America News Network HD</display-name>
   </channel>
   <channel id="TUDN.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/tudn-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&amp;h=270" />
     <display-name lang="en">TUDN</display-name>
   </channel>
   <channel id="Showtime.Familyzone.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s25274_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/showtime-family-zone-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s25274_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Showtime Familyzone HD</display-name>
   </channel>
   <channel id="BUZZR.Stream.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s93430_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/buzzr-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s93430_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">BUZZR Stream</display-name>
   </channel>
   <channel id="Home.and.Garden.Television.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s49788_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hgtv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s49788_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Home and Garden Television HD</display-name>
   </channel>
   <channel id="Outdoor.Channel.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s46737_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/outdoor-channel-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s46737_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Outdoor Channel HD</display-name>
   </channel>
   <channel id="CNN.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnn-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">CNN HD</display-name>
   </channel>
@@ -54025,7 +54025,7 @@
     <display-name lang="en">Fox News Channel HD</display-name>
   </channel>
   <channel id="Newsmax.TV.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/newsmax-tv-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Newsmax TV HD</display-name>
   </channel>
@@ -54035,62 +54035,62 @@
     <display-name lang="en">AXS TV</display-name>
   </channel>
   <channel id="ROAR.TV.us2">
-    <icon src="https://dtil.tmsimg.com/assets/s102116_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/roar-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s102116_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">ROAR TV</display-name>
   </channel>
   <channel id="CNN.International.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s10146_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s10146_ll_h15_ac.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s10146_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">CNN International</display-name>
   </channel>
   <channel id="NewsNation.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s91096_ll_h15_af.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/news-nation-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s91096_ll_h15_af.png?w=360&amp;h=270" />
     <display-name lang="en">NewsNation</display-name>
   </channel>
   <channel id="National.Geographic.Wild.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s67331_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nat-geo-wild-alt-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s67331_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">National Geographic Wild HD</display-name>
   </channel>
   <channel id="MTVLIVE.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s49141_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/mtv-live-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s49141_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">MTVLIVE</display-name>
   </channel>
   <channel id="Laff.us2">
-    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002NRDSC.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/laff-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG002NRDSC.png?w=360&amp;h=270" />
     <display-name lang="en">Laff</display-name>
   </channel>
   <channel id="ESPNU.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s60696_ll_h15_aa.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-u-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s60696_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">ESPNU HD</display-name>
   </channel>
   <channel id="Movies!.us2">
-    <icon src="https://images.open-epg.com/45736.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/movies-us.png" />
     <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s81275_h15_ab.png" />
     <display-name lang="en">Movies!</display-name>
   </channel>
   <channel id="IFC.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59444_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ifc-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59444_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">IFC HD</display-name>
   </channel>
   <channel id="Fuse.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s59116_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fuse-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59116_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">Fuse HD</display-name>
   </channel>
   <channel id="Syfy.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s58623_ll_h15_ae.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/syfy-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s58623_ll_h15_ae.png?w=360&amp;h=270" />
     <display-name lang="en">Syfy HD</display-name>
   </channel>
   <channel id="Game.Show.Network.HD.us2">
-    <icon src="http://dtil.tmsimg.com/assets/s68827_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/game-show-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s68827_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">Game Show Network HD</display-name>
   </channel>
@@ -454305,37 +454305,37 @@
     </rating>
   </programme>
   <channel id="WABC-DT.us_locals1">
-    <icon src="https://dtil.tmsimg.com/assets/s10003_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://dtil.tmsimg.com/assets/s10003_ll_h15_ab.png?w=512&amp;h=270" />
     <icon src="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">WABC-DT</display-name>
   </channel>
   <channel id="WCBS-DT.us_locals1">
-    <icon src="http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-logo-white-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s28711_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">WCBS-DT</display-name>
   </channel>
   <channel id="WSCV-DT.us_locals1">
-    <icon src="http://dtil.tmsimg.com/assets/s73245_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/telemundo-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s73245_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">WSCV-DT</display-name>
   </channel>
   <channel id="WGN-DT.us_locals1">
-    <icon src="http://dtil.tmsimg.com/assets/s51306_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cw-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s51306_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">WGN-DT</display-name>
   </channel>
   <channel id="WNBC-DT.us_locals1">
-    <icon src="http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbc-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&amp;h=270" />
     <display-name lang="en">WNBC-DT</display-name>
   </channel>
   <channel id="WFXT-DT.us_locals1">
-    <icon src="http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">WFXT-DT</display-name>
   </channel>
   <channel id="KRPC-LD.us_locals1">
-    <icon src="http://dtil.tmsimg.com/assets/s78584_ll_h15_ab.png?w=360&amp;h=270" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/heartland-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s78584_ll_h15_ab.png?w=360&amp;h=270" />
     <display-name lang="en">KRPC-LD</display-name>
   </channel>
@@ -468634,7 +468634,7 @@
   </programme>
   <channel id="SABC.News.za">
     <display-name lang="en">SABC News</display-name>
-    <icon src="https://images.open-epg.com/40293.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/south-africa/sabc-news-za.png" />
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/SAN.png" />
     </channel>
   <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="SABC.News.za">
