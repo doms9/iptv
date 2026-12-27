@@ -9,13 +9,14 @@ from scrapers.utils import get_logger, leagues, network
 
 log = get_logger(Path(__file__).stem)
 
-BASE_M3U8 = Path(__file__).parent / "base.m3u8"
+files = [Path(__file__).parent / file for file in ("base.m3u8", "TV.xml")]
 
-EPG_FILE = Path(__file__).parent / "TV.xml"
+BASE_M3U8, EPG_FILE = files
+
 
 EPG_URLS = [
     f"https://epgshare01.online/epgshare01/epg_ripper_{EPG_ID}.xml.gz"
-    for EPG_ID in [
+    for EPG_ID in (
         "AU1",
         "CA2",
         "CH1",
@@ -36,7 +37,7 @@ EPG_URLS = [
         "US_LOCALS1",
         # "UY1",
         "ZA1",
-    ]
+    )
 ]
 
 DUMMIES = {
