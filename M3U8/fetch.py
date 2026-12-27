@@ -129,7 +129,7 @@ async def main() -> None:
                 asyncio.create_task(stream85x.scrape()),
                 # asyncio.create_task(streamfree.scrape()),
                 asyncio.create_task(streamgate.scrape()),
-                # asyncio.create_task(streamtp.scrape()),
+                asyncio.create_task(streamtp.scrape()),
                 asyncio.create_task(tvf90.scrape()),
                 asyncio.create_task(webcast.scrape()),
                 # asyncio.create_task(xyz2.scrape()),

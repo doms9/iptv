@@ -4,7 +4,7 @@ from collections.abc import KeysView
 from dataclasses import dataclass
 from functools import partial
 from itertools import chain
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 from .utils import Cache, Event, Time, get_logger, leagues, network
 
@@ -69,7 +69,11 @@ async def process_event(url: str, url_num: int) -> str | None:
 
     log.info(f"URL {url_num}) Captured M3U8")
 
-    return source_url
+    splits = urlsplit(source_url)
+
+    params = [(k, v) for k, v in parse_qsl(splits.query) if k.lower() != "remote"]
+
+    return urlunsplit(splits._replace(query=urlencode(params)))
 
 
 async def get_events(cached_keys: KeysView[str]) -> list[FUTEvent]:
