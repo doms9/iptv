@@ -126,13 +126,19 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
     ):
         return events
 
+    urls = {
+        k: urljoin(f"{url}", k.lower())
+        for k, _ in SPORT_URLS.items()
+        for _, url in soups
+    }
+
     start_ts = now.delta(minutes=-30).timestamp()
     end_ts = now.delta(minutes=30).timestamp()
 
     name_ptrn = re.compile(r"^\/match\/\d*-")
 
     for soup, url in soups:
-        sport = next((k for k, v in SPORT_URLS.items() if v == url), "Live Event")
+        sport = next((k for k, v in urls.items() if v == url), "Live Event")
 
         for event in soup.css("section.lgs > a"):
             if not (href := event.attributes.get("href")):
@@ -160,7 +166,7 @@ async def get_events(cached_keys: KeysView[str]) -> list[Event]:
                 Event(
                     sport=sport,
                     name=name,
-                    link=urljoin(BASE_URL, href),
+                    link=urljoin(f"{url}", href),
                     event_ts=event_ts,
                 )
             )
@@ -208,7 +214,7 @@ async def scrape(browser: Browser) -> None:
                     entry = {
                         "source": source,
                         "logo": logo,
-                        "refer": BASE_URL,
+                        "refer": ev.link,
                         "timestamp": ev.event_ts,
                         "tvg-id": tvg_id or "Live.Event.us",
                         "link": ev.link,
