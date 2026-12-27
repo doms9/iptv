@@ -217,7 +217,6 @@ async def scrape(browser: Browser) -> None:
                         "refer": ev.link,
                         "timestamp": ev.event_ts,
                         "tvg-id": tvg_id or "Live.Event.us",
-                        "link": ev.link,
                     }
 
                     cached_sources[key] = entry
