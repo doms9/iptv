@@ -1098,3 +1098,8 @@ http://193.47.62.59/hls/FLLLAAAAA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JNNNN.m3u8
+
+#EXTINF:-1 tvg-chno="286" tvg-id="Ice.Hockey.Dummy.us" tvg-name="[hockey] Vegas Golden Knights vs. Minnesota Wild 1 (SPRTSBITE)" tvg-logo="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f3d2.png" group-title="Live Events",[hockey] Vegas Golden Knights vs. Minnesota Wild 1 (SPRTSBITE)
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-76c9e8dd6c3834a840e3.m3u8?cdn=1
