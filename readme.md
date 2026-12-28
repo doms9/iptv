@@ -6,12 +6,11 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2026-12-28 00:10 UTC
+## [Base](M3U8/base.m3u8) Log @ 2026-12-28 10:13 UTC
 
-<h3>✅ Working Streams: 170<br>❌ Dead Streams: 3</h3>
+<h3>✅ Working Streams: 170<br>❌ Dead Streams: 2</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
-<tr><td><a href='https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8'>Laff TV</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8'>NBC</a></td><td>HTTP Error (502)</td></tr>
 <tr><td><a href='https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8'>TSN 5</a></td><td>cURL Error (28)</td></tr>
 </table>
