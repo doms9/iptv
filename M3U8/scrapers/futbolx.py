@@ -16,7 +16,7 @@ TAG = "FUTBOLX"
 
 CACHE_FILE = Cache(TAG, exp=14_400)
 
-BASE_URL = "https://www.futbol-x.xyz"
+BASE_URL = "https://www.futbol-x.top"
 
 SPORT_URLS = [
     urljoin(BASE_URL, f"api/{sport}.json")
@@ -81,7 +81,7 @@ async def get_events(cached_keys: KeysView[str]) -> list[FUTEvent]:
 
     events: list[FUTEvent] = []
 
-    tasks = [network.client_unv.get(url) for url in SPORT_URLS]
+    tasks = [network.request(url, log=log) for url in SPORT_URLS]
 
     results = await asyncio.gather(*tasks)
 

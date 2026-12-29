@@ -28,7 +28,7 @@ EPG_URLS = [
         # "FANDUEL1",
         "FR1",
         "HK1",
-        "IE1",
+        # "IE1",
         # "PEACOCK1",
         "PLEX1",
         "SV1",
