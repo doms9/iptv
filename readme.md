@@ -6,15 +6,22 @@
 [![license](https://img.shields.io/github/license/doms9/iptv?logoColor=86b58c)](LICENSE)
 ![python](https://img.shields.io/badge/Python-4584b6?logo=python&logoColor=fff)
 
-## [Base](M3U8/base.m3u8) Log @ 2027-01-01 10:05 UTC
+## [Base](M3U8/base.m3u8) Log @ 2027-01-01 21:26 UTC
 
-<h3>✅ Working Streams: 167<br>❌ Dead Streams: 5</h3>
+<h3>✅ Working Streams: 160<br>❌ Dead Streams: 12</h3>
 <table>
 <tr><th>Channel</th><th>Error (Code)</th></tr>
-<tr><td><a href='http://23.237.104.27:8080/USA_ABC/index.m3u8'>ABC</a></td><td>cURL Error (28)</td></tr>
-<tr><td><a href='http://23.237.104.106:8080/USA_WGN/index.m3u8'>CW</a></td><td>HTTP Error (404)</td></tr>
-<tr><td><a href='http://23.237.104.27:8080/USA_FOX/index.m3u8'>Fox</a></td><td>HTTP Error (404)</td></tr>
-<tr><td><a href='https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8'>NBC</a></td><td>HTTP Error (502)</td></tr>
+<tr><td><a href='https://tvsen6.aynaott.com/sdgavberybadfty67/index.m3u8'>AMC</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen6.aynaott.com/axs/index.m3u8'>AXS TV</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8'>Discovery Family Channel</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen5.aynaott.com/disney/index.m3u8'>Disney Junior</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen6.aynaott.com/foxbusineSRBT45/index.m3u8'>Fox Business</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen6.aynaott.com/golfchavgsgADf/index.m3u8'>Golf Channel</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8'>HGTV</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8'>MGM+</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen6.aynaott.com/tlc_hdASETfbse/index.m3u8'>TLC</a></td><td>cURL Error (28)</td></tr>
+<tr><td><a href='https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8'>The Travel Channel</a></td><td>HTTP Error (404)</td></tr>
+<tr><td><a href='https://tvsen7.aynaott.com/USA/index.m3u8'>USA Network</a></td><td>HTTP Error (404)</td></tr>
 <tr><td><a href='https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8'>beIN Sports USA</a></td><td>HTTP Error (404)</td></tr>
 </table>
 </div>
