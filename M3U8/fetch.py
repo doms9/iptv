@@ -6,25 +6,19 @@ from urllib.parse import quote
 
 from playwright.async_api import async_playwright
 from scrapers import (
-    dami,
     fawa,
     futbolx,
-    gsports,
     istreameast,
-    kingdome,
     la18hd,
     mainportal,
     sportsbite,
     sportspass,
     stream85x,
-    streamfree,
     streamgate,
     streamtp,
     streamxhd,
     tvf90,
     webcast,
-    xyz2,
-    xyzstreams,
 )
 from scrapers.utils import get_logger, network
 
@@ -112,28 +106,22 @@ async def main() -> None:
             # xtrnl_brwsr = await network.browser(p, external=True)
 
             pw_tasks = [
-                # asyncio.create_task(gsports.scrape(hdl_brwsr)),
                 asyncio.create_task(la18hd.scrape(hdl_brwsr)),
                 asyncio.create_task(sportspass.scrape(hdl_brwsr)),
                 asyncio.create_task(streamxhd.scrape(hdl_brwsr)),
-                # asyncio.create_task(kingdome.scrape(hdl_brwsr)),
             ]
 
             httpx_tasks = [
-                # asyncio.create_task(dami.scrape()),
                 asyncio.create_task(fawa.scrape()),
                 asyncio.create_task(futbolx.scrape()),
                 asyncio.create_task(istreameast.scrape()),
                 asyncio.create_task(mainportal.scrape()),
                 asyncio.create_task(sportsbite.scrape()),
                 asyncio.create_task(stream85x.scrape()),
-                # asyncio.create_task(streamfree.scrape()),
                 asyncio.create_task(streamgate.scrape()),
                 asyncio.create_task(streamtp.scrape()),
                 asyncio.create_task(tvf90.scrape()),
                 asyncio.create_task(webcast.scrape()),
-                # asyncio.create_task(xyz2.scrape()),
-                # asyncio.create_task(xyzstreams.scrape()),
             ]
 
             await asyncio.gather(*(pw_tasks + httpx_tasks))
@@ -146,25 +134,19 @@ async def main() -> None:
             await network.client.aclose()
 
     additions = (
-        dami.urls
-        | fawa.urls
+        fawa.urls
         | futbolx.urls
-        | gsports.urls
         | istreameast.urls
-        | kingdome.urls
         | la18hd.urls
         | mainportal.urls
         | sportsbite.urls
         | sportspass.urls
         | stream85x.urls
-        | streamfree.urls
         | streamgate.urls
         | streamtp.urls
         | streamxhd.urls
         | tvf90.urls
         | webcast.urls
-        | xyz2.urls
-        | xyzstreams.urls
     )
 
     live_events: list[str] = []
